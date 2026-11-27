@@ -1,0 +1,74 @@
+{
+  "order": ["mortgage", "vin", "paycheck", "gst", "auto"],
+  "tools": {
+    "mortgage": {
+      "title": "Canadian Mortgage Calculator",
+      "tab": "Mortgage",
+      "creditPath": "mortgage",
+      "creditLabel": "Mortgage Calculator",
+      "schema": {
+        "name": "UseCOS Canadian Mortgage Calculator",
+        "category": "FinanceApplication",
+        "citations": [
+          { "name": "Interest Act, R.S.C. 1985, c. I-15", "url": "https://laws-lois.justice.gc.ca/eng/acts/I-15/" },
+          { "name": "OSFI Guideline B-20: Residential Mortgage Underwriting Practices and Procedures", "url": "https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/residential-mortgage-underwriting-practices-procedures" },
+          { "name": "CMHC mortgage loan insurance premiums", "url": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/premium-information-for-homeowner-and-small-rental-loans" }
+        ]
+      }
+    },
+    "vin": {
+      "title": "VIN Decoder & Check-Digit Validator",
+      "tab": "VIN",
+      "creditPath": "vin",
+      "creditLabel": "VIN Decoder",
+      "schema": {
+        "name": "UseCOS VIN Decoder & Check-Digit Validator",
+        "category": "UtilitiesApplication",
+        "citations": [
+          { "name": "Motor Vehicle Safety Act, S.C. 1993, c. 16", "url": "https://laws-lois.justice.gc.ca/eng/acts/M-10.01/" },
+          { "name": "49 CFR Part 565: Vehicle Identification Number (VIN) requirements", "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-V/part-565" }
+        ]
+      }
+    },
+    "paycheck": {
+      "title": "Canadian Paycheck Calculator (Take-Home Pay)",
+      "tab": "Paycheck",
+      "creditPath": "pay",
+      "creditLabel": "Paycheck Calculator",
+      "schema": {
+        "name": "UseCOS Canadian Paycheck Calculator",
+        "category": "FinanceApplication",
+        "citations": [
+          { "name": "CRA: Canadian income tax rates for individuals", "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html" },
+          { "name": "CRA: CPP contribution rates, maximums and exemptions", "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html" },
+          { "name": "CRA: EI premium rates and maximums", "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html" }
+        ]
+      }
+    },
+    "gst": {
+      "title": "GST / HST Sales Tax Calculator (Canada)",
+      "tab": "GST/HST",
+      "creditPath": "gst",
+      "creditLabel": "GST/HST Calculator",
+      "schema": {
+        "name": "UseCOS Canadian GST / HST Calculator",
+        "category": "FinanceApplication",
+        "citations": [
+          { "name": "Excise Tax Act, R.S.C. 1985, c. E-15", "url": "https://laws-lois.justice.gc.ca/eng/acts/E-15/" },
+          { "name": "CRA: GST/HST rates by province", "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/charge-collect-which-rate.html" }
+        ]
+      }
+    },
+    "auto": {
+      "title": "Auto Loan Calculator (Canada)",
+      "tab": "Auto Loan",
+      "creditPath": "auto-loan-calculator-canada",
+      "creditLabel": "Auto Loan Calculator",
+      "schema": {
+        "name": "UseCOS Canadian Auto Loan Calculator",
+        "category": "FinanceApplication",
+        "citations": []
+      }
+    }
+  }
+}

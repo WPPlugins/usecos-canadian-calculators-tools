@@ -1,0 +1,49 @@
+<div class="usecos-tool-header">
+    <span class="usecos-tool-badge sage">13 provinces &amp; territories</span>
+    <h3 class="usecos-tool-title">{{title}}</h3>
+    <p class="usecos-tool-desc">Add GST/HST and provincial sales tax to a subtotal, or work backwards from a receipt total.</p>
+</div>
+
+<div class="usecos-grid">
+    <div class="usecos-field-group">
+        <label class="usecos-field-label" for="{{uid}}-mode">Calculation Mode</label>
+        <select id="{{uid}}-mode" class="usecos-select uct-gst-mode">
+            <option value="add" selected>Add tax to subtotal</option>
+            <option value="reverse">Remove tax from receipt total</option>
+        </select>
+    </div>
+
+    <div class="usecos-field-group">
+        <label class="usecos-field-label" for="{{uid}}-amount">Amount ($ CAD)</label>
+        <input type="number" inputmode="decimal" id="{{uid}}-amount" class="usecos-input uct-gst-amount" value="100.00" step="0.01" min="0" />
+    </div>
+
+    <div class="usecos-field-group">
+        <label class="usecos-field-label" for="{{uid}}-prov">Province / Territory</label>
+        <select id="{{uid}}-prov" class="usecos-select uct-gst-prov"></select>
+    </div>
+</div>
+
+<div class="usecos-results-grid" role="status" aria-live="polite">
+    <div class="usecos-result-box">
+        <span class="usecos-result-label">Subtotal Before Tax</span>
+        <span class="usecos-result-value uct-gst-net">$0.00</span>
+    </div>
+
+    <div class="usecos-result-box">
+        <span class="usecos-result-label">GST / HST</span>
+        <span class="usecos-result-value uct-gst-fed">$0.00</span>
+    </div>
+
+    <div class="usecos-result-box">
+        <span class="usecos-result-label">Provincial Tax (PST / RST / QST)</span>
+        <span class="usecos-result-value uct-gst-prov-tax">$0.00</span>
+    </div>
+
+    <div class="usecos-result-box highlight">
+        <span class="usecos-result-label">Total With Tax</span>
+        <span class="usecos-result-value accent uct-gst-total">$0.00</span>
+    </div>
+</div>
+
+<p class="usecos-footnote">Assumes a fully taxable purchase at the standard rate. Zero-rated and exempt items (such as basic groceries), rebates and provincial exemptions are not applied. Confirm rates with the CRA and your province before filing.</p>

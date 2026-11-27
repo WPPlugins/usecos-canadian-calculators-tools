@@ -1,0 +1,98 @@
+<div class="usecos-tool-header">
+    <span class="usecos-tool-badge amber">Monthly payments</span>
+    <h3 class="usecos-tool-title">{{title}}</h3>
+    <p class="usecos-tool-desc">Estimate the monthly payment, sales tax and total interest on a vehicle loan, including a trade-in and any amount still owing on it.</p>
+</div>
+
+<div class="usecos-grid">
+    <div class="usecos-field-group">
+        <label class="usecos-field-label" for="{{uid}}-price">Vehicle Price ($ CAD)</label>
+        <input type="number" inputmode="decimal" id="{{uid}}-price" class="usecos-input uct-auto-price" value="40000" step="500" min="0" />
+    </div>
+
+    <div class="usecos-field-group">
+        <label class="usecos-field-label" for="{{uid}}-down">Down Payment ($)</label>
+        <input type="number" inputmode="decimal" id="{{uid}}-down" class="usecos-input uct-auto-down" value="4000" step="500" min="0" />
+    </div>
+
+    <div class="usecos-field-group">
+        <label class="usecos-field-label" for="{{uid}}-trade">Trade-In Value ($)</label>
+        <input type="number" inputmode="decimal" id="{{uid}}-trade" class="usecos-input uct-auto-trade" value="0" step="500" min="0" />
+    </div>
+
+    <div class="usecos-field-group">
+        <label class="usecos-field-label" for="{{uid}}-owing">Still Owing on Trade-In ($)</label>
+        <input type="number" inputmode="decimal" id="{{uid}}-owing" class="usecos-input uct-auto-owing" value="0" step="500" min="0" />
+    </div>
+
+    <div class="usecos-field-group">
+        <label class="usecos-field-label" for="{{uid}}-prov">Province / Territory</label>
+        <select id="{{uid}}-prov" class="usecos-select uct-auto-prov"></select>
+    </div>
+
+    <div class="usecos-field-group">
+        <label class="usecos-field-label" for="{{uid}}-tax">
+            <span>Sales Tax (%)</span>
+            <span class="usecos-field-hint">edit if yours differs</span>
+        </label>
+        <input type="number" inputmode="decimal" id="{{uid}}-tax" class="usecos-input uct-auto-tax" value="13" step="0.001" min="0" max="30" />
+    </div>
+
+    <div class="usecos-field-group">
+        <label class="usecos-field-label" for="{{uid}}-fees">Dealer / Admin Fees ($)</label>
+        <input type="number" inputmode="decimal" id="{{uid}}-fees" class="usecos-input uct-auto-fees" value="0" step="100" min="0" />
+    </div>
+
+    <div class="usecos-field-group">
+        <label class="usecos-field-label" for="{{uid}}-rate">
+            <span>Interest Rate (%)</span>
+            <span class="usecos-field-hint">example only</span>
+        </label>
+        <input type="number" inputmode="decimal" id="{{uid}}-rate" class="usecos-input uct-auto-rate" value="7" step="0.05" min="0" max="35" />
+    </div>
+
+    <div class="usecos-field-group">
+        <label class="usecos-field-label" for="{{uid}}-term">Loan Term</label>
+        <select id="{{uid}}-term" class="usecos-select uct-auto-term">
+            <option value="36">36 months (3 yrs)</option>
+            <option value="48">48 months (4 yrs)</option>
+            <option value="60" selected>60 months (5 yrs)</option>
+            <option value="72">72 months (6 yrs)</option>
+            <option value="84">84 months (7 yrs)</option>
+        </select>
+    </div>
+</div>
+
+<div class="usecos-results-grid" role="status" aria-live="polite">
+    <div class="usecos-result-box highlight">
+        <span class="usecos-result-label">Monthly Payment</span>
+        <span class="usecos-result-value accent uct-auto-payment">$0</span>
+        <span class="usecos-result-sub uct-auto-payment-sub">Principal + interest</span>
+    </div>
+
+    <div class="usecos-result-box">
+        <span class="usecos-result-label">Amount Financed</span>
+        <span class="usecos-result-value uct-auto-financed">$0</span>
+        <span class="usecos-result-sub">After down payment and trade-in</span>
+    </div>
+
+    <div class="usecos-result-box">
+        <span class="usecos-result-label">Sales Tax</span>
+        <span class="usecos-result-value uct-auto-salestax">$0</span>
+        <span class="usecos-result-sub">On price less trade-in value</span>
+    </div>
+
+    <div class="usecos-result-box">
+        <span class="usecos-result-label">Total Interest</span>
+        <span class="usecos-result-value uct-auto-interest">$0</span>
+        <span class="usecos-result-sub uct-auto-interest-sub">Over the loan term</span>
+    </div>
+
+    <div class="usecos-result-box">
+        <span class="usecos-result-label">Total Cost</span>
+        <span class="usecos-result-value uct-auto-total">$0</span>
+        <span class="usecos-result-sub">Down payment + all payments</span>
+    </div>
+</div>
+
+<p class="usecos-footnote">Estimate only. Assumes one loan with equal monthly payments and tax charged on the price less the trade-in value. Vehicle tax rules vary by province, price and type of sale, and your lender's quote governs.</p>

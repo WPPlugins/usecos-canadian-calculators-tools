@@ -1,0 +1,70 @@
+<div class="usecos-tool-header">
+    <span class="usecos-tool-badge sage uct-pay-badge">Canadian payroll deductions</span>
+    <h3 class="usecos-tool-title">{{title}}</h3>
+    <p class="usecos-tool-desc">Estimate take-home pay after federal and provincial income tax, CPP/QPP and EI/QPIP for a single employee.</p>
+</div>
+
+<div class="usecos-grid">
+    <div class="usecos-field-group">
+        <label class="usecos-field-label" for="{{uid}}-amount">Gross Pay ($ CAD)</label>
+        <input type="number" inputmode="decimal" id="{{uid}}-amount" class="usecos-input uct-pay-amount" value="75000" step="500" min="0" />
+    </div>
+
+    <div class="usecos-field-group">
+        <label class="usecos-field-label" for="{{uid}}-period">Pay Period</label>
+        <select id="{{uid}}-period" class="usecos-select uct-pay-period">
+            <option value="annual" selected>Per year (salary)</option>
+            <option value="monthly">Per month</option>
+            <option value="semi-monthly">Twice a month (24/yr)</option>
+            <option value="biweekly">Every 2 weeks (26/yr)</option>
+            <option value="weekly">Per week</option>
+        </select>
+    </div>
+
+    <div class="usecos-field-group">
+        <label class="usecos-field-label" for="{{uid}}-prov">Province / Territory</label>
+        <select id="{{uid}}-prov" class="usecos-select uct-pay-prov"></select>
+    </div>
+
+    <div class="usecos-field-group">
+        <label class="usecos-field-label" for="{{uid}}-rrsp">
+            <span>RRSP Contribution ($/yr)</span>
+            <span class="usecos-field-hint">optional</span>
+        </label>
+        <input type="number" inputmode="decimal" id="{{uid}}-rrsp" class="usecos-input uct-pay-rrsp" value="0" step="500" min="0" />
+    </div>
+</div>
+
+<div class="usecos-results-grid" role="status" aria-live="polite">
+    <div class="usecos-result-box highlight">
+        <span class="usecos-result-label">Take-Home Pay</span>
+        <span class="usecos-result-value accent uct-pay-net-period">$0</span>
+        <span class="usecos-result-sub uct-pay-net-period-sub">Per pay period</span>
+    </div>
+
+    <div class="usecos-result-box">
+        <span class="usecos-result-label">Annual Take-Home</span>
+        <span class="usecos-result-value uct-pay-net-year">$0</span>
+        <span class="usecos-result-sub uct-pay-keep">Share of gross you keep</span>
+    </div>
+
+    <div class="usecos-result-box">
+        <span class="usecos-result-label">Income Tax</span>
+        <span class="usecos-result-value uct-pay-income-tax">$0</span>
+        <span class="usecos-result-sub">Federal + provincial, per year</span>
+    </div>
+
+    <div class="usecos-result-box">
+        <span class="usecos-result-label">Payroll Deductions</span>
+        <span class="usecos-result-value uct-pay-payroll">$0</span>
+        <span class="usecos-result-sub uct-pay-payroll-sub">CPP + EI, per year</span>
+    </div>
+
+    <div class="usecos-result-box">
+        <span class="usecos-result-label">Total Deductions</span>
+        <span class="usecos-result-value uct-pay-total">$0</span>
+        <span class="usecos-result-sub">Tax + payroll, per year</span>
+    </div>
+</div>
+
+<p class="usecos-footnote">Estimate for a single employee claiming only the basic personal amount, with employment income only. It does not include other credits, benefits, pension or union deductions. Your employer's payroll deductions and your tax return decide the actual amounts. <span class="uct-pay-year"></span></p>

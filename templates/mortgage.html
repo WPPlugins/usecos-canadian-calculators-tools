@@ -1,0 +1,88 @@
+<div class="usecos-tool-header">
+    <span class="usecos-tool-badge">Semi-annual compounding</span>
+    <h3 class="usecos-tool-title">{{title}}</h3>
+    <p class="usecos-tool-desc">Payment, default-insurance premium and stress-test estimate using the Canadian fixed-rate convention: interest compounds semi-annually, not in advance.</p>
+</div>
+
+<div class="usecos-grid">
+    <div class="usecos-field-group">
+        <label class="usecos-field-label" for="{{uid}}-price">Home Purchase Price ($ CAD)</label>
+        <input type="number" inputmode="decimal" id="{{uid}}-price" class="usecos-input uct-mort-price" value="750000" step="5000" min="0" />
+    </div>
+
+    <div class="usecos-field-group">
+        <label class="usecos-field-label" for="{{uid}}-down-amt">
+            <span>Down Payment</span>
+            <span class="usecos-field-hint">min. varies by price</span>
+        </label>
+        <div class="usecos-range-wrap">
+            <input type="number" inputmode="decimal" id="{{uid}}-down-amt" class="usecos-input usecos-input--amt uct-mort-down-amt" value="150000" step="2500" min="0" />
+            <input type="number" inputmode="decimal" aria-label="Down payment percent" class="usecos-input usecos-input--pct uct-mort-down-pct" value="20" min="0" max="100" step="0.5" />
+            <span class="usecos-range-unit" aria-hidden="true">%</span>
+        </div>
+    </div>
+
+    <div class="usecos-field-group">
+        <label class="usecos-field-label" for="{{uid}}-rate">
+            <span>Interest Rate (%)</span>
+            <span class="usecos-field-hint">example only</span>
+        </label>
+        <input type="number" inputmode="decimal" id="{{uid}}-rate" class="usecos-input uct-mort-rate" value="5" step="0.05" min="0" max="25" />
+    </div>
+
+    <div class="usecos-field-group">
+        <label class="usecos-field-label" for="{{uid}}-amort">Amortization Period</label>
+        <select id="{{uid}}-amort" class="usecos-select uct-mort-amort">
+            <option value="15">15 Years</option>
+            <option value="20">20 Years</option>
+            <option value="25" selected>25 Years (Standard)</option>
+            <option value="30">30 Years (conditions apply if insured)</option>
+        </select>
+    </div>
+
+    <div class="usecos-field-group">
+        <label class="usecos-field-label" for="{{uid}}-freq">Payment Frequency</label>
+        <select id="{{uid}}-freq" class="usecos-select uct-mort-freq">
+            <option value="monthly" selected>Monthly (12/yr)</option>
+            <option value="acc-biweekly">Accelerated Bi-Weekly (26/yr)</option>
+            <option value="biweekly">Standard Bi-Weekly (26/yr)</option>
+            <option value="weekly">Weekly (52/yr)</option>
+        </select>
+    </div>
+</div>
+
+<p class="usecos-alert warning uct-mort-note" role="status" hidden></p>
+
+<div class="usecos-results-grid" role="status" aria-live="polite">
+    <div class="usecos-result-box highlight">
+        <span class="usecos-result-label">Estimated Payment</span>
+        <span class="usecos-result-value accent uct-mort-payment">$0</span>
+        <span class="usecos-result-sub uct-mort-payment-sub">Principal + interest</span>
+    </div>
+
+    <div class="usecos-result-box">
+        <span class="usecos-result-label">Total Mortgage</span>
+        <span class="usecos-result-value uct-mort-loan">$0</span>
+        <span class="usecos-result-sub">Loan + insurance premium</span>
+    </div>
+
+    <div class="usecos-result-box">
+        <span class="usecos-result-label">Default Insurance</span>
+        <span class="usecos-result-value uct-mort-cmhc">$0</span>
+        <span class="usecos-result-sub uct-mort-cmhc-sub">Required below 20% down</span>
+    </div>
+
+    <div class="usecos-result-box">
+        <span class="usecos-result-label">Total Interest</span>
+        <span class="usecos-result-value uct-mort-interest">$0</span>
+        <span class="usecos-result-sub uct-mort-interest-sub">Over full amortization</span>
+    </div>
+
+    <div class="usecos-result-box">
+        <span class="usecos-result-label">Stress-Test Payment</span>
+        <span class="usecos-result-value uct-mort-stress">$0 /mo</span>
+        <span class="usecos-result-sub uct-mort-stress-sub">Qualifying payment</span>
+    </div>
+</div>
+
+<p class="usecos-footnote">Estimate only. Assumes a fixed-rate mortgage compounded semi-annually and the CMHC premium schedule for purchases under $1.5M. Your lender's actual payment, premium and qualifying rules apply.</p>

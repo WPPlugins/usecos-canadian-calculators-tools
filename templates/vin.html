@@ -1,0 +1,16 @@
+<div class="usecos-tool-header">
+    <span class="usecos-tool-badge amber">ISO 3779 · 49 CFR Part 565</span>
+    <h3 class="usecos-tool-title">{{title}}</h3>
+    <p class="usecos-tool-desc">Checks the position-9 check digit and decodes region, manufacturer code, model year and plant from a 17-character VIN. Runs entirely in your browser.</p>
+</div>
+
+<div class="usecos-vin-row">
+    <input type="text" id="{{uid}}-vin" aria-label="17-character VIN" class="usecos-input uct-vin-input" value="{{vin_value}}" placeholder="Enter a 17-character VIN" maxlength="20" autocomplete="off" autocapitalize="characters" spellcheck="false" />
+    <button type="button" class="usecos-btn uct-vin-btn">Decode VIN</button>
+</div>
+
+<div class="usecos-alert uct-vin-alert" role="status" hidden></div>
+
+<table class="usecos-vin-table uct-vin-details" hidden></table>
+
+<p class="usecos-footnote">This checks a VIN's structure. It is not a vehicle history report and does not show recalls, liens, accidents or theft status.</p>
